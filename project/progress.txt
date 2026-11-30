@@ -1,5 +1,4 @@
-simulation voice might be done
-still have to do for violin
+voice and violin circuit done
 
 still have to do score for both in python
 
