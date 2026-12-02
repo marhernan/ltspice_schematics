@@ -1,4 +1,4 @@
 .pixi/
-*.wav
+#*.wav
 __pycache__/
 
