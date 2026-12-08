@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.86/win64" 1795995185 0
+<REAPER_PROJECT 0.1 "7.86/win64" 1796308766 0
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -19,8 +19,8 @@
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
-  CURSOR 99.5
-  ZOOM 35.85960413809067 2918 0
+  CURSOR 120
+  ZOOM 35.85960413809067 3424 0
   VZOOMEX 6 0
   USE_REC_CFG 0
   RECMODE 1
@@ -111,7 +111,7 @@
     AUTOMODE 0
     PANLAWFLAGS 3
     VOLPAN 0.46136861156001 0 -1 -1 1
-    MUTESOLO 0 0 0
+    MUTESOLO 1 0 0
     IPHASE 0
     PLAYOFFS 0 1
     ISBUS 0 0
@@ -119,7 +119,7 @@
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
     FIXEDLANES 9 0 0 0 0
     LANEREC -1 -1 -1 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 64
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -139,7 +139,7 @@
       <VST "VSTi: ReaSynth (Cockos)" reasynth.dll 0 "" 1919251321<5653547265737972656173796E746800> ""
         eXNlcu9e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABEAAAAAAAAAAAAEAA=
         776t3g3wrd4AAAAAcbkLPDMz8z4AAAAAAAAAAM5NAD9JSLo8AAAAAAAAAD+JSdU9qvESPwAAAD8AAAAAAAAAAAAAAAA=
-        AAAQAAAA
+        AFByb2dyYW0gMQAQAAAA
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -149,13 +149,13 @@
     <ITEM
       POSITION 10
       SNAPOFFS 0
-      LENGTH 102
+      LENGTH 114
       LOOP 0
       ALLTAKES 0
       FADEIN 1 0 0 1 0 0 0 1 0 0 1 0 0
       FADEOUT 1 0 0 1 0 0 0 1 0 0 1 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {8CEAD994-3FB6-4A3C-B88F-AD1E24FCFB1F}
       IID 1
       NAME 01-MIDI
@@ -358,13 +358,45 @@
         E 320 80 3f 00
         E 80 90 3e 7f
         E 480 80 3e 00
-        e 0 90 41 7f
-        e 480 80 41 00
+        E 0 90 41 7f
+        E 480 80 41 00
         E 240 90 3f 7f
         E 480 80 3f 00
         E 0 90 3f 7f
         E 480 80 3f 00
-        E 15360 b0 7b 00
+        E 0 90 3f 7f
+        E 2880 80 3f 00
+        E 0 90 3d 7f
+        E 480 80 3d 00
+        E 0 90 3c 7f
+        E 480 80 3c 00
+        E 0 90 3f 7f
+        E 480 80 3f 00
+        E 0 90 3d 7f
+        E 480 80 3d 00
+        E 0 90 3d 7f
+        E 3840 80 3d 00
+        E 0 90 3c 7b
+        E 480 80 3c 00
+        E 0 90 3a 7b
+        E 480 80 3a 00
+        E 0 90 3d 7b
+        E 480 80 3d 00
+        E 0 90 3c 7b
+        E 480 80 3c 00
+        E 0 90 3c 7b
+        E 3840 80 3c 00
+        E 0 90 3c 7f
+        E 480 80 3c 00
+        E 0 90 3a 7f
+        E 480 80 3a 00
+        E 0 90 3d 7f
+        E 480 80 3d 00
+        E 0 90 3c 7f
+        E 480 80 3c 00
+        e 0 90 3c 7f
+        e 3840 80 3c 00
+        E 12480 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
         GUID {E3A3C57F-C731-4B60-B141-960975466B3E}
@@ -372,7 +404,7 @@
         SRCCOLOR 0
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
         VELLANE -1 100 0 0 1
-        CFGEDITVIEW 122719.957988 0.132689 44 12 0 0 0 0 0 0.5
+        CFGEDITVIEW 146708.382047 0.132689 44 12 0 0 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 0
         CFGEDIT 1 1 0 1 0 0 1 1 1 1 1 0.25 574 320 1423 714 0 0 0 0 0 0 0 1 0 0.5 0 0 1 64
@@ -386,13 +418,14 @@
     AUTOMODE 0
     PANLAWFLAGS 3
     VOLPAN 0.29907261314897 0 -1 -1 1
-    MUTESOLO 0 0 0
+    MUTESOLO 1 0 0
     IPHASE 0
     PLAYOFFS 0 1
     ISBUS 0 0
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
     FIXEDLANES 9 0 0 0 0
+    LANEREC -1 -1 -1 0
     SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 64
@@ -413,7 +446,7 @@
       <VST "VSTi: ReaSynth (Cockos)" reasynth.dll 0 "" 1919251321<5653547265737972656173796E746800> ""
         eXNlcu9e7f4AAAAAAgAAAAEAAAAAAAAAAgAAAAAAAABEAAAAAAAAAAAAEAA=
         776t3g3wrd6mm8Q7F7fROgAAAABOYpA+w/XoPs5NAD/pZ4g9AAAAAAAAAD8AAIA/SOF6PgAAAD8AAAAAAAAAAAAAAAA=
-        AAAQAAAA
+        AFByb2dyYW0gMQAQAAAA
       >
       MULTIFXLINK 0
       FLOATPOS 0 0 0 0
@@ -725,5 +758,31 @@
         CFGEDIT 1 1 0 1 0 0 1 1 1 1 1 0.5 574 320 1423 714 0 0 0 0 0 0 0 1 0 0.5 0 0 1 64
       >
     >
+  >
+  <TRACK {5DF47EF0-29C0-4822-9F52-EECCEC963C31}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {5DF47EF0-29C0-4822-9F52-EECCEC963C31}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
   >
 >
