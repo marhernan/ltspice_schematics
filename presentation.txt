@@ -1,0 +1,31 @@
+slide # : purpose of slide
+
+content of slide
+
+==================
+1 : introduction
+
+name of the project: 
+filter circuit
+
+problem defintion and motivation:
+take boring or simple wave and use electronic componentns such as
+resistors, capacitors, op amps and potentiemeres. 
+
+
+====
+
+2
+
+
+
+==
+
+homo
+
+challanges:
+logistics, and IT, not having a datasheet for TRS
+
+
+
+
