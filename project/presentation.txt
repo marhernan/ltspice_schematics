@@ -18,6 +18,8 @@ electronic instruments like electric guitars.
 
 bad at singing and playing insturment so we get make a circuit play music
 
+Mario Hernandez , Temugen Otgonband , Benny Miranda
+
 ====
 
 2 : materials
@@ -31,17 +33,104 @@ bad at singing and playing insturment so we get make a circuit play music
 3x 9v batteries 
 
 becuase we are using op amps circuits, we dont need to use inductors. We are also working with
-frequencies way below 1MHz which aren't ideal op-amps filters
+low value frequencies way below 1MHz which aren't ideal op-amps filters
 
-we were thinking of emulating the timber of human vocals and violin based on a song we chose. 
+===========
 
-==
+simulation
+
+we used LTspice to simulate the circuit and see the oscillator graphs and see if the circuit does
+generate the low-pass, and bandpass filter. So instead of auditory output. it will be a visual output.
 
 
-challanges:
-logistics, and IT, not having a datasheet for TRS
+==========
+
+3: what is timber?
+
+Timber are the characteristics of sound that allow different instruments playing the same
+note to be distinguished from one another. When a piano and violin play the same note you can tell
+which instrument is which, based on the different sound profiles.
+
+it can be referred to as sound quality and tone quality.
+
+===============
+
+
+4: what would match our desired sound charactersics?
+
+we were thinking of emulating the timber of human vocals and violin using filter circuits
+and shape of wave, ex. sine, square, triangle, sawtooth.
+
+========
+
+5: violin circuit
+
+saw , low pass , sallen key filter
+
+
+=======
+
+6: voice circuit
+
+square, bandpass , mfb filter
+
+
+=====
+
+7: mixer
+
+adds both of the signals together
+
+=====
+
+8: signal of things, source input
+
+we play a .wav file of sawtooth and square waves arranged to play the song we chose
+
+the thing is. i were trying to transcribe a song but realized that it was going to take too much time so we
+choose one that was already transcribed to .midi
+
+=====
+
+9: how the signal leaves the laptop playing the .wav file
+
+we are using an aux that is TRS. tip ring sleeve. we didnt get a datasheet with the breakboard board
+so i had to do a contuinity test with a DMM and see which pins beep while being connected to the
+sleeve ring and sleep
+
+We got:
+Tip: Pin 5, Left channel
+Sleeve: Pin 1 , ground
+Ring: Pin 2, Right channel
+
+the .wav file is playing the left channel is playing the sawtooth 
+while the right channel is playing the square
+
+The sawtooth input will go through the tip and the square will move through the ring of the cable.
+The breakout board, will then distribute each channel input through the pins and out a cable
+
+======
+
+10 : mixer
+
+the mixer will then combine both filtered outputs of the op amps int one and send it out through another breakoutboard
+
+======
+
+11 : componentn values change sound
+
+we connected a potentionmeter to the resistor going to ground of the sawtooth filter to change the
+value and see how it changes the sound
+
+======
+
+12 : enclosure
+
+we created an enclosure to protect the circuit.
+
+====
+13 : resources
 
 resources:
+chapter 9: 
 book - page 536 (551 of pdf)
-
-
