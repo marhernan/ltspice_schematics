@@ -1,0 +1,47 @@
+slide # : purpose of slide
+
+content of slide
+
+==================
+1 : introduction
+
+name of the project: 
+active filter circuit
+
+problem defintion and motivation:
+changing the aural characteristics of simple waves through electronic components
+such as resistors, capacitors, op amps and potentiemeres. 
+We were motivated to create a project that was about music.
+The idea came from playing with the function generators from the lab.
+We already had a notion of electronics components through our experience with
+electronic instruments like electric guitars. 
+
+bad at singing and playing insturment so we get make a circuit play music
+
+====
+
+2 : materials
+2x dual op amps. 3x of the 4 were used
+2x male TRS (ring tip sleeve) 3.5 aux cable.
+2x TRS breakout boards
+9x 10k ohm resistors
+60k 1x resistor
+3x 10u electrolytic capacitors
+8x 10n capacitors. 4x were used to power the circuit
+3x 9v batteries 
+
+becuase we are using op amps circuits, we dont need to use inductors. We are also working with
+frequencies way below 1MHz which aren't ideal op-amps filters
+
+we were thinking of emulating the timber of human vocals and violin based on a song we chose. 
+
+==
+
+
+challanges:
+logistics, and IT, not having a datasheet for TRS
+
+resources:
+book - page 536 (551 of pdf)
+
+
