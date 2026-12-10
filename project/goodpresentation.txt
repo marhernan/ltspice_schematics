@@ -1,0 +1,15 @@
+slide 2:
+i dislike the sound of my voice and getting good at playing violin is difficult. to not let physilogical and lack
+of motor skills block aural satifaction, we thought of creating something that relies on external physical phenomenon that its timber can be manipulated enough to get a result we are satisfied with.
+
+slide 3:
+a close example that is similar to our goal project woud be a guitar amplifer. it takes conscience human input
+and turns it into sound
+
+everytime we worked with the function generators in the lab i always thought about how it can be used to create
+sound knowing that sound is just waves.
+
+slide 4:
+
+
+
